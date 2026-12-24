@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ôn Thi Vào 10 — Global Success 9</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-title">Global Success 9</span>
+        <span class="brand-sub">Ôn thi vào lớp 10</span>
+      </div>
+
+      <nav class="main-nav" aria-label="Điều hướng chính">
+        <button class="nav-btn active" data-section="units">Học theo Unit</button>
+        <button class="nav-btn" data-section="exams">Phòng Luyện Đề</button>
+        <button class="nav-btn" data-section="history">Lịch sử kết quả</button>
+      </nav>
+
+      <div class="topbar-actions">
+        <span id="sync-status" class="sync-status">Đang tải dữ liệu...</span>
+        <button id="btn-reload" class="btn-ghost" title="Tải lại dữ liệu mới nhất từ Google Sheets">Làm mới</button>
+      </div>
+    </div>
+  </header>
+
+  <div id="app-layout" class="app-layout">
+    <!-- Cột trái: Danh sách 12 Unit (tự ẩn khi sang Phòng Luyện Đề / Lịch sử) -->
+    <aside id="unit-sidebar" class="sidebar">
+      <div class="sidebar-label">CHƯƠNG TRÌNH LỚP 9</div>
+      <ul id="unit-list" class="unit-list"></ul>
+      <div class="sidebar-note">
+        Dữ liệu và đề thi được đồng bộ tự động từ Google Drive & Google Sheets.
+      </div>
+    </aside>
+
+    <!-- Vùng nội dung chính -->
+    <main id="main-content" class="main-content">
+      <div class="loading-box">Đang kết nối với Google Sheets...</div>
+    </main>
+  </div>
+
+  <div id="toast" class="toast" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
